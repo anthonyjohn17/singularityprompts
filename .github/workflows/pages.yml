@@ -22,6 +22,8 @@ jobs:
           tar --no-same-owner --no-same-permissions -xJf site.tar.xz -C site
           test -s site/index.html
           test -s site/404.html
+          test -s site/everyday/index.html
+          test "$(find site/everyday -mindepth 2 -name index.html -type f | wc -l)" -eq 303
           test -d site/_next/static
           test "$(find site/mode -name index.html -type f | wc -l)" -eq 512
           test -z "$(find site -type l -print -quit)"
