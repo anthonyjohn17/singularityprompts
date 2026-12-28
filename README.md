@@ -1,9 +1,16 @@
 # Astra Vault
 
-[Browse all 512 Pro modes](https://anthonyjohn17.github.io/astra-vault/)
+[Browse 512 prompts](https://anthonyjohn17.github.io/astra-vault/)
 
-Search by topic, filter by category or press / to focus the search field. Open a card to read and copy the full prompt. Press Escape to return to the results. Refresh a mode URL to see its standalone page and four related prompts.
+Astra Vault is a searchable prompt library maintained by John Anthony. Pick a task, add context, then copy a formatted prompt for ChatGPT, Claude, Gemini, Grok or another assistant.
 
-This repository distributes the static HTML, JavaScript, styles and local fonts for the Pro catalog. The Everyday life link opens the creator’s separate collection. The Pages workflow unpacks `site.tar.xz`, verifies the homepage and 512 mode pages, then publishes the site.
+## Using a prompt
 
-Design and original modes by [@zynexsol](https://x.com/zynexsol) at [AstraModes](https://astramodes.xyz/). Recreated with permission. [Instrument Sans](https://anthonyjohn17.github.io/astra-vault/Instrument-Sans-LICENSE.txt) and [JetBrains Mono](https://anthonyjohn17.github.io/astra-vault/JetBrains-Mono-LICENSE.txt) notices are included in the distribution. Independent project, unaffiliated with OpenAI.
+- Choose a format in the header. Press / to search or filter by category.
+- Open a prompt to add details. Changing the format preserves those details while the editor is open.
+- Copy your prompt, open the assistant and choose the model there. The site provides formatting and launch links. It does not run models or require API credentials.
+- Use **Copy link** to share a task without your notes. Press Escape to return to the results.
+
+## Distribution
+
+This repository contains the static release and its GitHub Pages workflow. The workflow unpacks `site.tar.xz`, checks the homepage and 512 standalone pages, then publishes them. The site includes local [Instrument Sans](https://anthonyjohn17.github.io/astra-vault/Instrument-Sans-LICENSE.txt) and [JetBrains Mono](https://anthonyjohn17.github.io/astra-vault/JetBrains-Mono-LICENSE.txt) font notices.
