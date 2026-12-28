@@ -1,4 +1,4 @@
-name: Publish Astra Vault
+name: Publish SingularityPrompts
 on:
   push:
     branches: [main]

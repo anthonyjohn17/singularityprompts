@@ -1,10 +1,10 @@
-# Astra Vault
+# SingularityPrompts
 
-[Pro modes · 512](https://anthonyjohn17.github.io/astra-vault/) · [Everyday life · 303](https://anthonyjohn17.github.io/astra-vault/everyday/)
+[Pro modes · 512](https://anthonyjohn17.github.io/singularityprompts/) · [Everyday life · 303](https://anthonyjohn17.github.io/singularityprompts/everyday/)
 
-Astra Vault is a searchable prompt library maintained by John Anthony. Pick a task, add context, then copy a formatted prompt for ChatGPT, Claude, Gemini, Grok or another assistant.
+SingularityPrompts is a searchable prompt library maintained by John Anthony. Pick a task, add context, then copy a formatted prompt for ChatGPT, Claude, Gemini, Grok or another assistant.
 
-Browse 815 prompts across twelve categories. Everyday life covers study, careers, workplace writing, money and daily routines. Each Everyday task shows the questions to answer and the format to expect. Try [Rewrite Resume for ATS](https://anthonyjohn17.github.io/astra-vault/everyday/ats-resume-mode/).
+Browse 815 prompts across twelve categories. Everyday life covers study, careers, workplace writing, money and daily routines. Each Everyday task shows the questions to answer and the format to expect. Try [Rewrite Resume for ATS](https://anthonyjohn17.github.io/singularityprompts/everyday/ats-resume-mode/).
 
 ## Using a prompt
 
@@ -15,4 +15,4 @@ Browse 815 prompts across twelve categories. Everyday life covers study, careers
 
 ## Distribution
 
-This repository contains the static release and its GitHub Pages workflow. The workflow unpacks `site.tar.xz`, checks both indexes and 815 standalone pages, then publishes them. The site includes local [Instrument Sans](https://anthonyjohn17.github.io/astra-vault/Instrument-Sans-LICENSE.txt) and [JetBrains Mono](https://anthonyjohn17.github.io/astra-vault/JetBrains-Mono-LICENSE.txt) font notices.
+This repository contains the static release and its GitHub Pages workflow. The workflow unpacks `site.tar.xz`, checks both indexes and 815 standalone pages, then publishes them. The site includes local [Instrument Sans](https://anthonyjohn17.github.io/singularityprompts/Instrument-Sans-LICENSE.txt) and [JetBrains Mono](https://anthonyjohn17.github.io/singularityprompts/JetBrains-Mono-LICENSE.txt) font notices.
